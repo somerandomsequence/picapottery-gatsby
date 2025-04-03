@@ -24,10 +24,9 @@ function Bio() {
                 borderRadius: `50%`,
               }} />
             <p>
-              Written by <strong>{author}</strong> who lives and works in San
-              Francisco building useful things.
+              Written by <strong>{author}</strong>.
               {` `}
-              <a href={`https://instgram.com/${social.instgram}`}>
+              <a href={`https://instagram.com/${social.instagram}`}>
                 You should follow him on Instgram
               </a>
             </p>
@@ -48,7 +47,9 @@ const bioQuery = graphql`query BioQuery {
     siteMetadata {
       author
       social {
-        twitter
+        instagram
+        bluesky
+        threads
       }
     }
   }

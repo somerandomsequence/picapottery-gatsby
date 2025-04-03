@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "gatsby";
+import { StaticImage } from "gatsby-plugin-image"
 import { useLocation } from "@reach/router";
 
 const Layout = (props) => {
@@ -70,35 +71,37 @@ const Layout = (props) => {
           </nav>
           <div className="site-head-center">
             <Link className="site-head-logo" to={`/`}>
-              {title}
+              <StaticImage
+                src='../img/pica-pottery-text-only.ai.png'
+                alt='Pica Pottery' />
             </Link>
           </div>
           <div className="site-head-right">
             <div className="social-links">
               <Link
-                to={`https://facebook.com/${social.facebook}`}
-                title="Facebook"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Facebook
-              </Link>
-              <Link
-                to={`https://instagram.com/${social.twitter}`}
+                to={`https://instagram.com/${social.instagram}`}
                 title="Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Instagram
               </Link>
-
               <Link
-                to={`https://github.com/lilxyzz/gatsby-clay`}
-                title="Github"
+                to={`https://bsky.app/profile/${social.bluesky}`}
+                title="Bluesky"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Github
+                Bluesky
+              </Link>
+
+              <Link
+                to={`https://threads.net/${social.threads}`}
+                title="Threads"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Threads
               </Link>
             </div>
           </div>
@@ -111,22 +114,7 @@ const Layout = (props) => {
       </main>
       <footer className="site-foot">
         &copy; {new Date().getFullYear()} <Link to={`/`}>{title}</Link> &mdash;
-        Built by {""}
-        <a
-          href="https://travislord.xyz/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Travis Lord
-        </a>
-        {""} & {""}
-        <a
-          href="https://github.com/abdulwaqar844"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Abdul Waqar
-        </a>
+        Caleb Phillips
       </footer>
     </div>
   );

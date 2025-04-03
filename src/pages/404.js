@@ -32,8 +32,9 @@ export const pageQuery = graphql`
       siteMetadata {
         title
         social{
-          twitter
-          facebook
+          instagram
+          bluesky
+          threads
         }
       }
     }

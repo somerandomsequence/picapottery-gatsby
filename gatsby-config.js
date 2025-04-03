@@ -9,11 +9,11 @@ module.exports = {
     author: siteConfig.author,
     description: siteConfig.description,
     image: siteConfig.image,
-    siteUrl: "https://clay-gatsby.netlify.app/",
+    siteUrl: "https://picapottery.com",
     social: {
-      twitter: siteConfig.twitter,
-      facebook: siteConfig.facebook,
-      github: siteConfig.github,
+      instagram: siteConfig.instagram,
+      bluesky: siteConfig.bluesky,
+      threads: siteConfig.threads,
     },
   },
   plugins: [
