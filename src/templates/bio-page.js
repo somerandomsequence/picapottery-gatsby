@@ -1,7 +1,7 @@
 import React from "react";
 import PropTypes from "prop-types";
 import { graphql } from "gatsby";
-import { GatsbyImage, getImage } from "gatsby-plugin-image";
+import { StaticImage } from "gatsby-plugin-image";
 import Layout from "../components/layout"
 import Seo from "../components/seo"
 // eslint-disable-next-line
@@ -17,25 +17,15 @@ const BioPage = (props) => {
         <Seo keywords={[`Gatsby Theme`, `Free Gatsby Template`, `Clay Gatsby Theme`]}
           title={post.frontmatter.title}
           description={post.frontmatter.description || ''}
-          image={post.frontmatter.thumbnail.childImageSharp.gatsbyImageData.images.fallback.src}
-
         />
         <article
-          className={`post-content ${post.frontmatter.thumbnail || `no-image`}`}
+          className={`post-content no-image`}
         >
           <header className="post-content-header">
             <h1 className="post-content-title">{post.frontmatter.title}</h1>
           </header>
           {post.frontmatter.description && (
             <p className="post-content-excerpt">{post.frontmatter.description}</p>
-          )}
-          {post.frontmatter.thumbnail && (
-            <div className="post-content-image">
-              <GatsbyImage
-                image={getImage(post.frontmatter.thumbnail)}
-                className="kg-image"
-                alt={post.frontmatter.title} />
-            </div>
           )}
           <div
             className="post-content-body"
