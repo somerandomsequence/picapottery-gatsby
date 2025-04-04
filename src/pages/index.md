@@ -1,7 +1,7 @@
 ---
 templateKey: index-page
 title: Pica Pottery
-image: /img/clay-images-7.jpg
+image: /img/pica-pottery-white-on-black-small.ai.jpg
 description: A charitable micropottery based in Portland, OR, USA
-thumbnail: /img/clay-images-7.jpg
+thumbnail: /img/pica-pottery-white-on-black-small.ai.jpg
 ---
