@@ -1,11 +1,10 @@
 import React from "react";
 import PropTypes from "prop-types";
 import { graphql } from "gatsby";
-import { StaticImage } from "gatsby-plugin-image";
+import { GatsbyImage,getImage } from "gatsby-plugin-image";
 import Layout from "../components/layout"
 import Seo from "../components/seo"
 // eslint-disable-next-line
-
 
 const BioPage = (props) => {
 
@@ -21,9 +20,6 @@ const BioPage = (props) => {
         <article
           className={`post-content no-image`}
         >
-          <header className="post-content-header">
-            <h1 className="post-content-title">{post.frontmatter.title}</h1>
-          </header>
           {post.frontmatter.description && (
             <p className="post-content-excerpt">{post.frontmatter.description}</p>
           )}
@@ -60,12 +56,6 @@ export const BioPageQuery = graphql`
         frontmatter {
           title
           description
-          thumbnail {
-            childImageSharp {
-              gatsbyImageData
-            
-            }
-          }
         }
         html
       }
