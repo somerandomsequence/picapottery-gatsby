@@ -71,7 +71,9 @@ const Layout = (props) => {
                 title="Shop"
                 target="_blank"
                 rel="noopener noreferrer"
-              />
+              >
+                Store
+              </a>
               <a
                 href={`https://instagram.com/${social.instagram}`}
                 title="Instagram"
