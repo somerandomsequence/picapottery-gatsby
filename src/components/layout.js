@@ -60,8 +60,7 @@ const Layout = (props) => {
           <div className="site-head-center">
             <Link className="site-head-logo" to={`/`}>
               <StaticImage
-                height='75px'
-                src='../img/pica-pottery-text-only.ai-small.png'
+                src='../img/pica-pottery-text-only.ai-vsmall.png'
                 alt='Pica Pottery' />
             </Link>
           </div>

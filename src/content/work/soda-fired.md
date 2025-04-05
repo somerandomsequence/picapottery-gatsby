@@ -1,6 +1,7 @@
 ---
 templateKey: work-sub-page
 thumbnail: /img/pots/soda1.jpg
+featuredimage: /img/pots/soda1.jpg
 date: 2022-02-04T10:06:48.715Z
 title: Soda Fired
 number: 4
