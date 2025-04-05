@@ -14,10 +14,10 @@ module.exports = {
       instagram: siteConfig.instagram,
       bluesky: siteConfig.bluesky,
       threads: siteConfig.threads,
+      etsy: siteConfig.etsy
     },
   },
   plugins: [
-
     {
       // keep as first gatsby-source-filesystem plugin for gatsby image support
       resolve: "gatsby-source-filesystem",
@@ -120,12 +120,12 @@ module.exports = {
         // purgeOnly : ['components/', '/main.css', 'bootstrap/'], // Purge only these files/folders
       },
     },
-    // {
-    //   resolve: `gatsby-plugin-google-analytics`,
-    //   options: {
-    //     //trackingId: `ADD YOUR TRACKING ID HERE`,
-    //   },
-    // },
+    {
+       resolve: `gatsby-plugin-google-analytics`,
+       options: {
+         trackingId: `G-S8G2G4QM9W`,
+       },
+    },
     // `gatsby-plugin-feed`,
     {
       resolve: `gatsby-plugin-manifest`,
@@ -133,8 +133,8 @@ module.exports = {
         name: siteConfig.name,
         short_name: siteConfig.shortName,
         start_url: siteConfig.prefix,
-        background_color: `#ffffff`,
-        theme_color: `#ffffff`,
+        background_color: `#000000`,
+        theme_color: `#000000`,
         display: `standalone`,
         resolve: `gatsby-plugin-manifest`,
         icon: siteConfig.manifest_icon,

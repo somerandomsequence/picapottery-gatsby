@@ -10,15 +10,14 @@ const WorkPage = ({ data }) => {
   const siteTitle = data.site.siteMetadata.title
   const social = data.site.siteMetadata.social
   const posts = data.allMarkdownRemark.edges
+  const keywords = data.site.siteMetadata.keywords
   let postCounter = 0
 
   return (
     <Layout title={siteTitle} social={social}>
-      <Seo keywords={[`Gatsby Theme`, `Free Gatsby Template`, `Clay Gatsby Theme`]}
+      <Seo keywords={keywords}
         title={data.markdownRemark.frontmatter.title}
         description={data.markdownRemark.frontmatter.description || ''}
-        image={data.markdownRemark.frontmatter.thumbnail.childImageSharp.fluid.src}
-
       />
 
       {data.site.siteMetadata.description && (
@@ -55,6 +54,7 @@ query IndexPage {
         instagram
         bluesky
         threads
+        etsy
       }
     }
   }

@@ -23,11 +23,11 @@ const BlogPostTemplate = (props) => {
       <Seo
         title={post.frontmatter.title}
         description={post.frontmatter.description || post.excerpt}
-        image={post.frontmatter.thumbnail.childImageSharp.gatsbyImageData.images.fallback.src}
+        image={post.frontmatter.featuredimage.childImageSharp.gatsbyImageData.images.fallback.src}
 
       />
       <article
-        className={`post-content ${post.frontmatter.thumbnail || `no-image`}`}
+        className={`post-content ${post.frontmatter.featuredimage || `no-image`}`}
       >
         <header className="post-content-header">
           <h1 className="post-content-title">{post.frontmatter.title}</h1>
@@ -35,10 +35,10 @@ const BlogPostTemplate = (props) => {
         {post.frontmatter.description && (
           <p className="post-content-excerpt">{post.frontmatter.description}</p>
         )}
-        {post.frontmatter.thumbnail && (
+        {post.frontmatter.featuredimage && (
           <div className="post-content-image">
             <GatsbyImage
-              image={getImage(post.frontmatter.thumbnail)}
+              image={getImage(post.frontmatter.featuredimage)}
               className="kg-image"
               alt={post.frontmatter.title} />
           </div>
@@ -83,6 +83,7 @@ export const pageQuery = graphql`
           instagram
           bluesky
           threads
+          etsy
         }
       }
     }
@@ -94,7 +95,7 @@ export const pageQuery = graphql`
         title
         date(formatString: "MMMM DD, YYYY")
         description
-        thumbnail {
+        featuredimage {
           childImageSharp {
             gatsbyImageData(layout: FULL_WIDTH)
           

@@ -1,4 +1,3 @@
-
 import React from "react"
 import { graphql } from "gatsby"
 
@@ -37,6 +36,7 @@ export const pageQuery = graphql`
       siteMetadata {
         title
         social{
+          etsy
           instagram
           bluesky
           threads
