@@ -5,10 +5,10 @@
   "version": "1.0.0",
   "author": "Travis lord <travis.lord89@gmail.com> & Abdul Waqar <abdulwaqar844@gmail.com>",
   "dependencies": {
-    "gatsby": "^5.13.7",
-    "gatsby-plugin-feed": "^5.13.1",
-    "gatsby-plugin-google-analytics": "^5.13.1",
-    "gatsby-plugin-image": "^3.13.1",
+    "gatsby-plugin-feed": "^5.14.0",
+    "gatsby": "^5.14.1",
+    "gatsby-plugin-image": "^3.14.0",
+    "gatsby-plugin-google-analytics": "^5.14.0",
     "gatsby-plugin-manifest": "^5.13.1",
     "gatsby-plugin-netlify": "^5.1.1",
     "gatsby-plugin-netlify-cms": "^7.12.1",
@@ -48,7 +48,7 @@
     "postcss-custom-properties": "^14.0.4",
     "postcss-easy-import": "^4.0.0",
     "prettier": "^3.3.3",
-    "pretty-quick": "^4.0.0"
+    "pretty-quick": "^4.1.1"
   },
   "homepage": "https://github.com/lilxyzz/gatsby-clay#readme",
   "keywords": [
