@@ -1,10 +1,7 @@
 ---
 templateKey: index-page
-title: Clay Gatsby Theme 
-image: /img/clay-images-7.jpg
-description: A stunning Gatsby theme designed for captivating image-centric websites, perfect for photographers, portfolios, and blogs.
-thumbnail: /img/clay-images-7.jpg
-heading: Main Heading
-subheading: Sub HEading
-featuredimage: /img/clay-images-7.jpg
+title: Pica Pottery
+image: /img/pica-pottery-white-on-black-small.ai.jpg
+description: A charitable micropottery based in Portland, OR, USA
+thumbnail: /img/pica-pottery-white-on-black-small.ai.jpg
 ---

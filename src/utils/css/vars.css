@@ -12,7 +12,9 @@
     --color-primary: #3eb0ef;
     --color-base: #fff;
     --color-border: #ddd;
-    --color-bg: #000000;
+    --color-bg: #111;
+    --font-color: #eee;
+    --color-links: #eee;
 
     /* Old BG--color-bg: #f8f8f8;*/
     

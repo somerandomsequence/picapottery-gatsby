@@ -123,6 +123,7 @@ html {
     box-sizing: inherit;
 }
 a {
+    text-decoration: underline dotted;
     background-color: transparent;
 }
 a:active,
@@ -337,7 +338,7 @@ blockquote cite a {
 
 a {
     color: color(var(--color-primary) l(-5%));
-    text-decoration: none;
+    text-decoration: underline;
     transition: 0.4s ease;
 }
 
