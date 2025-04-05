@@ -47,6 +47,7 @@ export const IndexPageQuery = graphql`
             instagram
             bluesky
             threads
+            etsy
           }    
         }
       }

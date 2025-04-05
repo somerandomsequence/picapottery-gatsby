@@ -66,6 +66,14 @@ const Layout = (props) => {
           </div>
           <div className="site-head-right">
             <div className="social-links">
+              <a 
+                href={`http://${social.etsy}.etsy.com`}
+                title="Shop"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Shop
+              </a>
               <a
                 href={`https://instagram.com/${social.instagram}`}
                 title="Instagram"

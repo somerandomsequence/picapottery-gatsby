@@ -14,10 +14,10 @@ module.exports = {
       instagram: siteConfig.instagram,
       bluesky: siteConfig.bluesky,
       threads: siteConfig.threads,
+      etsy: siteConfig.etsy
     },
   },
   plugins: [
-
     {
       // keep as first gatsby-source-filesystem plugin for gatsby image support
       resolve: "gatsby-source-filesystem",

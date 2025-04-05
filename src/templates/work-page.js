@@ -54,6 +54,7 @@ query IndexPage {
         instagram
         bluesky
         threads
+        etsy
       }
     }
   }

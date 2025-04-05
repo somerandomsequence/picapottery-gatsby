@@ -57,6 +57,7 @@ export const BioPageQuery = graphql`
             instagram
             bluesky
             threads
+            etsy
           }
         }
       }

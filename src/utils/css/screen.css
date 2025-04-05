@@ -165,6 +165,14 @@ footer.site-foot a {
   white-space: nowrap;
 }
 
+.nav-home a {
+  text-decoration: none;
+}
+
+.social-links a {
+  text-decoration: none;
+}
+
 .nav {
   display: flex;
   margin: 0 0 0 -12px;
