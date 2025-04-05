@@ -41,7 +41,7 @@ const ContactPage = ({ data }, location) => {
     <Layout title={siteTitle} social={social}>
       <Seo title={data.markdownRemark.frontmatter.title}
         description={data.markdownRemark.frontmatter.description} 
-        image={data.markdownRemark.frontmatter.thumbnail.childImageSharp.gatsbyImageData.images.fallback.src}
+        image={data.markdownRemark.frontmatter.featuredimage.childImageSharp.gatsbyImageData.images.fallback.src}
         />
      
       <article className="contact-form page-template ">
@@ -197,7 +197,7 @@ const indexQuery = graphql`
       frontmatter {
         title
         description
-        thumbnail {
+        featuredimage {
           childImageSharp {
             gatsbyImageData(layout: FULL_WIDTH)
                     }

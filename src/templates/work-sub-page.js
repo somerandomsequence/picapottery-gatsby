@@ -23,7 +23,7 @@ const BlogPostTemplate = (props) => {
       <Seo
         title={post.frontmatter.title}
         description={post.frontmatter.description || post.excerpt}
-        image={post.frontmatter.thumbnail.childImageSharp.gatsbyImageData.images.fallback.src}
+        image={post.frontmatter.featuredimage.childImageSharp.gatsbyImageData.images.fallback.src}
 
       />
       <article
@@ -94,7 +94,7 @@ export const pageQuery = graphql`
         title
         date(formatString: "MMMM DD, YYYY")
         description
-        thumbnail {
+        featuredimage {
           childImageSharp {
             gatsbyImageData(layout: FULL_WIDTH)
           

@@ -64,6 +64,12 @@ export const BioPageQuery = graphql`
         frontmatter {
           title
           description
+            featuredimage {
+              childImageSharp {
+                gatsbyImageData(layout: FULL_WIDTH)
+          
+              }
+            }
         }
         html
       }

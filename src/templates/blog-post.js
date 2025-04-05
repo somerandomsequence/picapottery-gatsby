@@ -24,7 +24,7 @@ const BlogPostTemplate = (props) => {
       <SEO
         title={post.frontmatter.title}
         description={post.frontmatter.description || post.excerpt}
-        image={post.frontmatter.thumbnail.childImageSharp.gatsbyImageData.images.fallback.src}
+        image={post.frontmatter.featuredimage.childImageSharp.gatsbyImageData.images.fallback.src}
       />
       <article
         className={`post-content ${post.frontmatter.featuredimage || `no-image`}`}

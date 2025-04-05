@@ -335,10 +335,10 @@ footer.site-foot a {
   .social-links {
     flex-direction: column;
     align-items: flex-start;
-  }
+  }site-head-open
 
   .site-head-open {
-    background: rgba(255, 255, 255, 1);
+    background: var(--color-bg);
     transition: background 0.5s ease-out;
     transition-delay: 0.25;
     overflow: hidden;
