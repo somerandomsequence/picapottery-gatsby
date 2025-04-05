@@ -5,78 +5,6 @@
   X-XSS-Protection: 1; mode=block
   X-Content-Type-Options: nosniff
   Referrer-Policy: same-origin
-/static/montserrat-latin-100-8d7d79679b70dbe27172b6460e7a7910.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-100-ec38980a9e0119a379e2a9b3dbb1901a.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-100italic-e279051046ba1286706adc886cf1c96b.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-100italic-3b325a3173c8207435cd1b76e19bf501.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-200-9d266fbbfa6cab7009bd56003b1eeb67.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-200-2d8ba08717110d27122e54c34b8a5798.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-200italic-6e5b3756583bb2263eb062eae992735e.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-200italic-a0d6f343e4b536c582926255367a57da.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-300-00b3e893aab5a8fd632d6342eb72551a.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-300-ea303695ceab35f17e7d062f30e0173b.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-300italic-56f34ea368f6aedf89583d444bbcb227.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-300italic-54b0bf2c8c4c12ffafd803be2466a790.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-400-b71748ae4f80ec8c014def4c5fa8688b.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-400-0659a9f4e90db5cf51b50d005bff1e41.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-400italic-6eed6b4cbb809c6efc7aa7ddad6dbe3e.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-400italic-7583622cfde30ae49086d18447ab28e7.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-500-091b209546e16313fd4f4fc36090c757.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-500-edd311588712a96bbf435fad264fff62.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-500italic-c90ced68b46050061d1a41842d6dfb43.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-500italic-5146cbfe02b1deea5dffea27a5f2f998.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-600-0480d2f8a71f38db8633b84d8722e0c2.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-600-b77863a375260a05dd13f86a1cee598f.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-600italic-cf46ffb11f3a60d7df0567f8851a1d00.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-600italic-c4fcfeeb057724724097167e57bd7801.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-700-7dbcc8a5ea2289d83f657c25b4be6193.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-700-99271a835e1cae8c76ef8bba99a8cc4e.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-700italic-c41ad6bdb4bd504a843d546d0a47958d.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-700italic-6779372f04095051c62ed36bc1dcc142.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-800-db9a3e0ba7eaea32e5f55328ace6cf23.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-800-4e3c615967a2360f5db87d2f0fd2456f.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-800italic-bf45bfa14805969eda318973947bc42b.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-800italic-fe82abb0bcede51bf724254878e0c374.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-900-e66c7edc609e24bacbb705175669d814.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-900-8211f418baeb8ec880b80ba3c682f957.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-900italic-4454c775e48152c1a72510ceed3603e2.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/montserrat-latin-900italic-efcaa0f6a82ee0640b83a0916e6e8d68.woff
-  Cache-Control: public, max-age=31536000, immutable
 /static/merriweather-latin-300-fc117160c69a8ea0851b26dd14748ee4.woff2
   Cache-Control: public, max-age=31536000, immutable
 /static/merriweather-latin-300-58b18067ebbd21fda77b67e73c241d3b.woff
@@ -205,19 +133,91 @@
   Cache-Control: public, max-age=31536000, immutable
 /static/nunito-latin-900italic-02a2b409ce7bbc6e9ba9844314a5e9b7.woff
   Cache-Control: public, max-age=31536000, immutable
-/styles.1025de3b2f05920cc548.css
+/static/montserrat-latin-100-8d7d79679b70dbe27172b6460e7a7910.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-100-ec38980a9e0119a379e2a9b3dbb1901a.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-100italic-e279051046ba1286706adc886cf1c96b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-100italic-3b325a3173c8207435cd1b76e19bf501.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-200-9d266fbbfa6cab7009bd56003b1eeb67.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-200-2d8ba08717110d27122e54c34b8a5798.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-200italic-6e5b3756583bb2263eb062eae992735e.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-200italic-a0d6f343e4b536c582926255367a57da.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-300-00b3e893aab5a8fd632d6342eb72551a.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-300-ea303695ceab35f17e7d062f30e0173b.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-300italic-56f34ea368f6aedf89583d444bbcb227.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-300italic-54b0bf2c8c4c12ffafd803be2466a790.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-400-b71748ae4f80ec8c014def4c5fa8688b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-400-0659a9f4e90db5cf51b50d005bff1e41.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-400italic-6eed6b4cbb809c6efc7aa7ddad6dbe3e.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-400italic-7583622cfde30ae49086d18447ab28e7.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-500-091b209546e16313fd4f4fc36090c757.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-500-edd311588712a96bbf435fad264fff62.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-500italic-c90ced68b46050061d1a41842d6dfb43.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-500italic-5146cbfe02b1deea5dffea27a5f2f998.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-600-0480d2f8a71f38db8633b84d8722e0c2.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-600-b77863a375260a05dd13f86a1cee598f.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-600italic-cf46ffb11f3a60d7df0567f8851a1d00.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-600italic-c4fcfeeb057724724097167e57bd7801.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-700-7dbcc8a5ea2289d83f657c25b4be6193.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-700-99271a835e1cae8c76ef8bba99a8cc4e.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-700italic-c41ad6bdb4bd504a843d546d0a47958d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-700italic-6779372f04095051c62ed36bc1dcc142.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-800-db9a3e0ba7eaea32e5f55328ace6cf23.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-800-4e3c615967a2360f5db87d2f0fd2456f.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-800italic-bf45bfa14805969eda318973947bc42b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-800italic-fe82abb0bcede51bf724254878e0c374.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-900-e66c7edc609e24bacbb705175669d814.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-900-8211f418baeb8ec880b80ba3c682f957.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-900italic-4454c775e48152c1a72510ceed3603e2.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/montserrat-latin-900italic-efcaa0f6a82ee0640b83a0916e6e8d68.woff
+  Cache-Control: public, max-age=31536000, immutable
+/styles.ef1afa3b018a12a28398.css
   Cache-Control: public, max-age=31536000, immutable
 /108-7643f406787dad98db63.js.LICENSE.txt
   Cache-Control: public, max-age=31536000, immutable
 /532a2f07-9bd70d2729fef71dd4a8.js.LICENSE.txt
   Cache-Control: public, max-age=31536000, immutable
-/app-f7bb4212bde3a5397634.js.LICENSE.txt
+/app-69c36c15f3231b3c9dc7.js.LICENSE.txt
   Cache-Control: public, max-age=31536000, immutable
 /framework-18e1ac5827d230fa20ae.js.LICENSE.txt
   Cache-Control: public, max-age=31536000, immutable
-/app-f7bb4212bde3a5397634.js
+/app-69c36c15f3231b3c9dc7.js
   Cache-Control: public, max-age=31536000, immutable
-/webpack-runtime-6fac275d5333a076d44f.js
+/webpack-runtime-a84f16d0af2243d3aeae.js
   Cache-Control: public, max-age=31536000, immutable
 /577-11f1695f0e5ecc4d3785.js
   Cache-Control: public, max-age=31536000, immutable
@@ -247,11 +247,13 @@
   Cache-Control: public, max-age=31536000, immutable
 /532a2f07-9bd70d2729fef71dd4a8.js
   Cache-Control: public, max-age=31536000, immutable
-/e4865fe844211a60687f99d54a1f4e5d225718ca-812dfc0997674e06ee92.js
+/e4865fe844211a60687f99d54a1f4e5d225718ca-0e082f86385e6b92035e.js
   Cache-Control: public, max-age=31536000, immutable
-/app-f7bb4212bde3a5397634.js.map
+/d05c69b7e2ae689edf7f407ce013146ad1f9722b-5e404b6bc686db9cc5a3.js
   Cache-Control: public, max-age=31536000, immutable
-/webpack-runtime-6fac275d5333a076d44f.js.map
+/app-69c36c15f3231b3c9dc7.js.map
+  Cache-Control: public, max-age=31536000, immutable
+/webpack-runtime-a84f16d0af2243d3aeae.js.map
   Cache-Control: public, max-age=31536000, immutable
 /577-11f1695f0e5ecc4d3785.js.map
   Cache-Control: public, max-age=31536000, immutable
@@ -281,7 +283,9 @@
   Cache-Control: public, max-age=31536000, immutable
 /532a2f07-9bd70d2729fef71dd4a8.js.map
   Cache-Control: public, max-age=31536000, immutable
-/e4865fe844211a60687f99d54a1f4e5d225718ca-812dfc0997674e06ee92.js.map
+/e4865fe844211a60687f99d54a1f4e5d225718ca-0e082f86385e6b92035e.js.map
+  Cache-Control: public, max-age=31536000, immutable
+/d05c69b7e2ae689edf7f407ce013146ad1f9722b-5e404b6bc686db9cc5a3.js.map
   Cache-Control: public, max-age=31536000, immutable
 /static/*
   Cache-Control: public, max-age=31536000, immutable
