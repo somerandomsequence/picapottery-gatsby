@@ -43,7 +43,7 @@ self.__precacheManifest = [
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "6bbc397d6be29444040e8c9317c75c28"
+    "revision": "aed53d8ae6b7749cad21c6ae3f2613fe"
   },
   {
     "url": "manifest.webmanifest",
