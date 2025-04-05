@@ -8,12 +8,12 @@ import Seo from "../components/seo"
 
 const BioPage = (props) => {
 
-
     const { markdownRemark: post, site } = props.data;
+    const keywords = site.siteMetadata.keywords;
 
     return (
         <Layout location={props.location} title={site.siteMetadata.title } social={site.siteMetadata.social}>
-        <Seo keywords={[`Gatsby Theme`, `Free Gatsby Template`, `Clay Gatsby Theme`]}
+        <Seo keywords={keywords}
           title={post.frontmatter.title}
           description={post.frontmatter.description || ''}
         />
@@ -22,6 +22,14 @@ const BioPage = (props) => {
         >
           {post.frontmatter.description && (
             <p className="post-content-excerpt">{post.frontmatter.description}</p>
+          )}
+          {post.frontmatter.featuredimage && (
+            <div className="post-content-image">
+              <GatsbyImage
+                image={getImage(post.frontmatter.featuredimage)}
+                className="kg-image"
+                alt={post.frontmatter.title} />
+            </div>
           )}
           <div
             className="post-content-body"

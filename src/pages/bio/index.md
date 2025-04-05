@@ -1,7 +1,7 @@
 ---
 templateKey: bio-page
 thumbnail: /img/pica-pottery-white-on-black-small.ai.jpg
-featuredimage: /img/pica-pottery-white-on-black-small.ai.jpg
+featuredimage: /img/pica-pottery-sign-25x25in-mockup.jpg
 date: 2023-03-02T10:17:05.133Z
 title: About
 description: Quardle oodle ardle wardle doodle, the magpies said.

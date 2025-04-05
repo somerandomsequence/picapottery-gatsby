@@ -123,6 +123,7 @@ html {
     box-sizing: inherit;
 }
 a {
+    text-decoration: underline dotted;
     background-color: transparent;
 }
 a:active,

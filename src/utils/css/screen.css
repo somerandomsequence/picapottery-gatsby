@@ -185,7 +185,7 @@ footer.site-foot a {
   padding: 10px 12px;
   color: var(--color-base);
   font-weight: 600;
-  opacity: 0.4;
+  opacity: 0.5;
 }
 
 .nav-current a,
@@ -202,21 +202,7 @@ footer.site-foot a {
 }
 
 .site-head-logo {
-  /*font-family: 'Libre Barcode 39', cursive;*/
-  font-family: 'Muli',sans-serif;
-  flex-shrink: 0;
-  display: block;
   padding: 10px;
-  color: var(--color-base);
-  font-size: 3rem;
-  line-height: 1em;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-}
-
-.site-head-logo:hover {
-  text-decoration: none;
 }
 
 .site-head-logo img {

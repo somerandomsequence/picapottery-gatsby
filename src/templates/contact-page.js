@@ -45,10 +45,10 @@ const ContactPage = ({ data }, location) => {
         />
      
       <article className="contact-form page-template ">
-      {data.markdownRemark.frontmatter.thumbnail && (
+      {data.markdownRemark.frontmatter.featuredimage && (
         <div className="post-content-image">
           <GatsbyImage
-            image={getImage(data.markdownRemark.frontmatter.thumbnail)}
+            image={getImage(data.markdownRemark.frontmatter.featuredimage)}
             className="kg-image"
             alt={data.markdownRemark.frontmatter.title} />
         </div>
@@ -207,8 +207,7 @@ const indexQuery = graphql`
     }
   }
 `
-
-export default props => (
+const Named = (props) => (
   <StaticQuery
     query={indexQuery}
     render={data => (
@@ -216,6 +215,7 @@ export default props => (
     )}
   />
 )
+export default Named;
 
 
 // import React from 'react'

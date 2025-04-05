@@ -8,9 +8,9 @@ const siteConfig = {
   bluesky: 'picapottery.bsky.social' ,
   instagram: 'picapottery',
   threads: '@picapottery',
-  manifest_icon:`src/img/vase.png`,
-  image:`/vase.png`
-
+  manifest_icon:`src/img/pica-pottery-favicon.ai.png`,
+  image:`/pica-pottery-favicon.ai.png`,
+  keywords: [`Pica Pottery`,`Pottery`,`Ceramics`]
 }
 
 module.exports = siteConfig

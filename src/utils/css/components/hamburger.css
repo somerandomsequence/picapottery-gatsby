@@ -5,7 +5,7 @@
     margin: 0;
     padding: 2px 0;
     border: 0;
-    color: black !important;
+    color: var(--font-color) !important;
     font: inherit;
     text-transform: none;
     background-color: transparent;
@@ -33,7 +33,7 @@
     position: absolute;
     width: 20px;
     height: 1px;
-    background-color: #000000fb;
+    background-color: var(--font-color);
     border-radius: 4px;
     transition: transform 0.15s ease;
 }

@@ -47,50 +47,51 @@ const Layout = (props) => {
                 className={`nav-home  ${data.pathname.includes("/work") ? "nav-current" : ""} `}
                 role="menuitem"
               >
-                <Link to={`/work`}>Work</Link>
+                <Link to={`/work`}>Gallery</Link>
               </li>
               <li
-                className={`nav-home  ${data.pathname.includes("/elements") ? "nav-current" : ""} `}
+                className={`nav-home  ${data.pathname.includes("/contact") ? "nav-current" : ""} `}
                 role="menuitem"
               >
-                <Link to={`/elements`}>Elements</Link>
+                <Link to={`/contact`}>Contact</Link>
               </li>
             </ul>
           </nav>
           <div className="site-head-center">
             <Link className="site-head-logo" to={`/`}>
               <StaticImage
-                src='../img/pica-pottery-text-only.ai.png'
+                height='75px'
+                src='../img/pica-pottery-text-only.ai-small.png'
                 alt='Pica Pottery' />
             </Link>
           </div>
           <div className="site-head-right">
             <div className="social-links">
-              <Link
-                to={`https://instagram.com/${social.instagram}`}
+              <a
+                href={`https://instagram.com/${social.instagram}`}
                 title="Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Instagram
-              </Link>
-              <Link
-                to={`https://bsky.app/profile/${social.bluesky}`}
+              </a>
+              <a
+                href={`https://bsky.app/profile/${social.bluesky}`}
                 title="Bluesky"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Bluesky
-              </Link>
+              </a>
 
-              <Link
-                to={`https://threads.net/${social.threads}`}
+              <a
+                href={`https://threads.net/${social.threads}`}
                 title="Threads"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Threads
-              </Link>
+              </a>
             </div>
           </div>
         </div>
