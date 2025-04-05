@@ -21,5 +21,6 @@ Testing is an immense effort. I generally test all materials I collect at cone 0
 
 ![wildclay1](/img/pots/wildclay4.jpg)
 ![wildclay1](/img/pots/wildclay5.jpg)
-![wildclay1](/img/pots/wildclay6.jpg)
+![sfsu3](/img/pots/ukraini-mug.jpg)
+
 
