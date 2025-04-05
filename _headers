@@ -5,134 +5,6 @@
   X-XSS-Protection: 1; mode=block
   X-Content-Type-Options: nosniff
   Referrer-Policy: same-origin
-/static/alegreya-latin-400-f607aa719f59c32e577b543d82da15b0.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-400-db098d9bbdcd94f8f0d0df3446f30bf1.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-400italic-8a0ccdb7eee90ab7d7aa79d40c13f279.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-400italic-997da1524e7869325936da6d2c8ac0d9.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-500-0df32eaf11fdaf36643b2ca191b15657.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-500-f1d33cafacf14c9f2248577b094e6a35.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-500italic-6e6a7356942e95c24c3a403cccb97733.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-500italic-f86dab9c43829598356f6c038f4f7aa9.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-700-74d1b457031071a7bdee631a6174636f.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-700-ab6de58ef8a9f8a2eb72865925b08d94.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-700italic-5684c7a60b9951baa9838afb618ea70d.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-700italic-69ae4ffae90a3469319dac62d989f197.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-800-1ea3e43d33a96504f730c0f3ed269eee.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-800-417e7357ab6fbcbd32a71dac021bb110.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-800italic-614c4f3e543d152c634b521dee400489.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-800italic-7bae29ea4b703f4de568ccbb0554902c.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-900-0fb0a1d1b80d643b6be0cb5031bfc11e.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-900-2ef44a4d99b0a344984cc32994128054.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-900italic-be223b79ba7a26f4e3b629e93f5290c5.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/alegreya-latin-900italic-e9985176860b983e3397cbe9b992d964.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-300-fc117160c69a8ea0851b26dd14748ee4.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-300-58b18067ebbd21fda77b67e73c241d3b.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-300italic-fe29961474f8dbf77c0aa7b9a629e4bc.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-300italic-23c3f1f88683618a4fb8d265d33d383a.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-400-d9479e8023bef9cbd9bf8d6eabd6bf36.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-400-040426f99ff6e00b86506452e0d1f10b.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-400italic-2de7bfeaf08fb03d4315d49947f062f7.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-400italic-79db67aca65f5285964ab332bd65f451.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-700-4b08e01d805fa35d7bf777f1b24314ae.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-700-22fb8afba4ab1f093b6ef9e28a9b6e92.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-700italic-cd92541b177652fffb6e3b952f1c33f1.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-700italic-f87f3d87cea0dd0979bfc8ac9ea90243.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-900-f813fc6a4bee46eda5224ac7ebf1b7be.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-900-5d4e42cb44410674acd99153d57df032.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-900italic-b7901d85486871c1779c0e93ddd85656.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/merriweather-latin-900italic-9647f9fdab98756989a8a5550eb205c3.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-200-9c225f46c4b37be88e1ec1bd7f951974.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-200-6f8b98c692bbdfb3c11adf70835c1fbd.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-200italic-f676cc0fc1961dfe535fee40bd8a278f.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-200italic-d95e62d15b659c1faf86bc8bb07af37c.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-300-b959e8d004563d8cd96dec306d73f91d.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-300-3c037be66baa5e1d6617e2d83b246828.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-300italic-22754f73f619e917723a99c1a84f277a.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-300italic-120c351a2ef0bd18dc8a87d0046d648b.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-400-aeb21b79a21841c44124bf8595764022.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-400-e8aadc1b678fa56c9d09b8ea7ecb9f74.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-400italic-6eec535c10b0a90374671a497daca87c.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-400italic-e7edf90e10765451acb6022211df0675.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-600-84985ea9e2befff565748ded244d111e.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-600-51aac6462452f9d89a71db9d49c3c8f5.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-600italic-492585a577ef5f8f0d69966bbb93e0c9.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-600italic-90367a7e9657410d4b41ab5e9eb4d308.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-700-df0b57e17a0940db5c525000bdd83ecf.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-700-0ac78fedca8a4de6cedabd8762805817.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-700italic-0f07fb53b1ef8e6ff0f37ea657aa179d.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-700italic-9f973b986df693b6804f392679b1748d.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-800-500aa9f559d7be3a129d8484d9ce799b.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-800-c7c17be068562f90752e938b5bcfeafb.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-800italic-7b698a6e7e155bf1ea223df2d3305362.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-800italic-2b4ec9abf7de5a8d8e7ab5a0422c9c6c.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-900-1baf75ebec1b2afdd6cf1e238a227fbb.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-900-44df4f474f6fcd8dc05e1831ce423b7b.woff
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-900italic-e3c092a3e2314146e496821b2f051abb.woff2
-  Cache-Control: public, max-age=31536000, immutable
-/static/nunito-latin-900italic-02a2b409ce7bbc6e9ba9844314a5e9b7.woff
-  Cache-Control: public, max-age=31536000, immutable
 /static/montserrat-latin-100-8d7d79679b70dbe27172b6460e7a7910.woff2
   Cache-Control: public, max-age=31536000, immutable
 /static/montserrat-latin-100-ec38980a9e0119a379e2a9b3dbb1901a.woff
@@ -204,6 +76,134 @@
 /static/montserrat-latin-900italic-4454c775e48152c1a72510ceed3603e2.woff2
   Cache-Control: public, max-age=31536000, immutable
 /static/montserrat-latin-900italic-efcaa0f6a82ee0640b83a0916e6e8d68.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-300-fc117160c69a8ea0851b26dd14748ee4.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-300-58b18067ebbd21fda77b67e73c241d3b.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-300italic-fe29961474f8dbf77c0aa7b9a629e4bc.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-300italic-23c3f1f88683618a4fb8d265d33d383a.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-400-d9479e8023bef9cbd9bf8d6eabd6bf36.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-400-040426f99ff6e00b86506452e0d1f10b.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-400italic-2de7bfeaf08fb03d4315d49947f062f7.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-400italic-79db67aca65f5285964ab332bd65f451.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-700-4b08e01d805fa35d7bf777f1b24314ae.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-700-22fb8afba4ab1f093b6ef9e28a9b6e92.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-700italic-cd92541b177652fffb6e3b952f1c33f1.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-700italic-f87f3d87cea0dd0979bfc8ac9ea90243.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-900-f813fc6a4bee46eda5224ac7ebf1b7be.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-900-5d4e42cb44410674acd99153d57df032.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-900italic-b7901d85486871c1779c0e93ddd85656.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/merriweather-latin-900italic-9647f9fdab98756989a8a5550eb205c3.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-400-f607aa719f59c32e577b543d82da15b0.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-400-db098d9bbdcd94f8f0d0df3446f30bf1.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-400italic-8a0ccdb7eee90ab7d7aa79d40c13f279.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-400italic-997da1524e7869325936da6d2c8ac0d9.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-500-0df32eaf11fdaf36643b2ca191b15657.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-500-f1d33cafacf14c9f2248577b094e6a35.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-500italic-6e6a7356942e95c24c3a403cccb97733.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-500italic-f86dab9c43829598356f6c038f4f7aa9.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-700-74d1b457031071a7bdee631a6174636f.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-700-ab6de58ef8a9f8a2eb72865925b08d94.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-700italic-5684c7a60b9951baa9838afb618ea70d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-700italic-69ae4ffae90a3469319dac62d989f197.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-800-1ea3e43d33a96504f730c0f3ed269eee.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-800-417e7357ab6fbcbd32a71dac021bb110.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-800italic-614c4f3e543d152c634b521dee400489.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-800italic-7bae29ea4b703f4de568ccbb0554902c.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-900-0fb0a1d1b80d643b6be0cb5031bfc11e.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-900-2ef44a4d99b0a344984cc32994128054.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-900italic-be223b79ba7a26f4e3b629e93f5290c5.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/alegreya-latin-900italic-e9985176860b983e3397cbe9b992d964.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-200-9c225f46c4b37be88e1ec1bd7f951974.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-200-6f8b98c692bbdfb3c11adf70835c1fbd.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-200italic-f676cc0fc1961dfe535fee40bd8a278f.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-200italic-d95e62d15b659c1faf86bc8bb07af37c.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-300-b959e8d004563d8cd96dec306d73f91d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-300-3c037be66baa5e1d6617e2d83b246828.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-300italic-22754f73f619e917723a99c1a84f277a.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-300italic-120c351a2ef0bd18dc8a87d0046d648b.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-400-aeb21b79a21841c44124bf8595764022.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-400-e8aadc1b678fa56c9d09b8ea7ecb9f74.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-400italic-6eec535c10b0a90374671a497daca87c.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-400italic-e7edf90e10765451acb6022211df0675.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-600-84985ea9e2befff565748ded244d111e.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-600-51aac6462452f9d89a71db9d49c3c8f5.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-600italic-492585a577ef5f8f0d69966bbb93e0c9.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-600italic-90367a7e9657410d4b41ab5e9eb4d308.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-700-df0b57e17a0940db5c525000bdd83ecf.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-700-0ac78fedca8a4de6cedabd8762805817.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-700italic-0f07fb53b1ef8e6ff0f37ea657aa179d.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-700italic-9f973b986df693b6804f392679b1748d.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-800-500aa9f559d7be3a129d8484d9ce799b.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-800-c7c17be068562f90752e938b5bcfeafb.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-800italic-7b698a6e7e155bf1ea223df2d3305362.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-800italic-2b4ec9abf7de5a8d8e7ab5a0422c9c6c.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-900-1baf75ebec1b2afdd6cf1e238a227fbb.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-900-44df4f474f6fcd8dc05e1831ce423b7b.woff
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-900italic-e3c092a3e2314146e496821b2f051abb.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/static/nunito-latin-900italic-02a2b409ce7bbc6e9ba9844314a5e9b7.woff
   Cache-Control: public, max-age=31536000, immutable
 /styles.1025de3b2f05920cc548.css
   Cache-Control: public, max-age=31536000, immutable
