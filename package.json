@@ -70,7 +70,7 @@
     "format": "prettier --write src/**/*.{js,jsx}",
     "start": "gatsby clean &&  npm run develop",
     "serve": "gatsby serve",
-    "deploy": "yarn run gatsby build && yarn run gh-pages -d public --cname dev.picapottery.com"
+    "deploy": "yarn run gatsby build && yarn run gh-pages -d public --cname picapottery.com"
   },
   "husky": {
     "hooks": {
