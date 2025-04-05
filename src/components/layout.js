@@ -59,8 +59,8 @@ const Layout = (props) => {
           </nav>
           <div className="site-head-center">
             <Link className="site-head-logo" to={`/`}>
-              <StaticImage
-                src='../img/pica-pottery-text-only.ai-vsmall.png'
+              <img
+                src='../img/pica-pottery-text-only.ai-small.png'
                 alt='Pica Pottery' />
             </Link>
           </div>
@@ -71,9 +71,7 @@ const Layout = (props) => {
                 title="Shop"
                 target="_blank"
                 rel="noopener noreferrer"
-              >
-                Shop
-              </a>
+              />
               <a
                 href={`https://instagram.com/${social.instagram}`}
                 title="Instagram"
