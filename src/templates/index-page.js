@@ -19,7 +19,6 @@ const IndexPage = ({ data }) => {
                 title={data.markdownRemark.frontmatter.title}
                 description={data.markdownRemark.frontmatter.description ||  ''}
                 image={data.markdownRemark.frontmatter.thumbnail.childImageSharp.fluid.src}
-
             />           
             <div className="post-feed">
                 {posts.map(({ node }) => {
@@ -37,7 +36,7 @@ const IndexPage = ({ data }) => {
                   className={`post-card with-image`}
                   style={
                     {
-                      backgroundImage: `url(/img/pots/spoonrest.jpg)`,
+                      backgroundImage: `url(${data.markdownRemark.frontmatter.shopimage.childImageSharp.fluid.src})`,
                     }
                   }
                 >
@@ -72,6 +71,13 @@ export const IndexPageQuery = graphql`
         frontmatter {
           title
           description
+          shopimage {
+            childImageSharp {
+              fluid(maxWidth: 1360) {
+                ...GatsbyImageSharpFluid
+              }
+            }
+          }
           thumbnail {
             childImageSharp {
               fluid(maxWidth: 1360) {

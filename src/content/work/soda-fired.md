@@ -6,6 +6,7 @@ date: 2022-02-04T10:06:48.715Z
 title: Soda Fired
 number: 4
 pagetype:
+    - main
 description: "Soda firing is a dynamic atmospheric firing process where sodium bicarbonate is introduced into the kiln at peak temperature."
 ---
 
