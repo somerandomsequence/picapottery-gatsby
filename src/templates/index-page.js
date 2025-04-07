@@ -1,6 +1,6 @@
 import React from "react";
 // import PropTypes from "prop-types";
-import { graphql } from "gatsby";
+import { graphql, Link } from "gatsby";
 import Layout from "../components/layout"
 import Seo from "../components/seo"
 import PostCard from "../components/postCard"
@@ -33,6 +33,23 @@ const IndexPage = ({ data }) => {
                         />
                     )
                 })}
+                <article
+                  className={`post-card with-image`}
+                  style={
+                    {
+                      backgroundImage: `url(/img/pots/spoonrest.jpg)`,
+                    }
+                  }
+                >
+                  <Link to={`http://${social.etsy}.etsy.com`} 
+                        className="post-card-link">
+                    <div className="post-card-content">
+                      <h2 className="post-card-title">
+                        Shop
+                      </h2>
+                    </div>
+                  </Link>
+                </article>
             </div>
         </Layout>
     )
@@ -63,7 +80,6 @@ export const IndexPageQuery = graphql`
             }
           }
         }
-        
       }
       allMarkdownRemark(
         filter: {frontmatter: {pagetype: {eq: "main"}}}
