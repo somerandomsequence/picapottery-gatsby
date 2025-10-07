@@ -1,7 +1,7 @@
 const siteConfig = {
   name: 'Pica Pottery',
   shortName: 'Pica Pottery',
-  description: 'A Charitable Micropottery',
+  description: 'A Production Micropottery Based in Portland, OR, USA',
   url: 'picapottery.com', // Domain of your site without prefix!
   prefix: '/',
   author: 'Caleb Phillips',
