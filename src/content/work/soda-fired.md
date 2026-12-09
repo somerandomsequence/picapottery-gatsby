@@ -1,7 +1,7 @@
 ---
 templateKey: work-sub-page
-thumbnail: /img/pots/soda1.jpg
-featuredimage: /img/pots/soda1.jpg
+thumbnail: /img/pots/sodavase.jpg
+featuredimage: /img/pots/sodavase.jpg
 date: 2022-02-04T10:06:48.715Z
 title: Soda Fired
 number: 4
@@ -21,3 +21,5 @@ With soda fired wares, I use slightly different forms that are intended to work 
 ![soda4](/img/pots/soda4.jpg)
 
 ![soda5](/img/pots/soda5.jpg)
+
+![soda1](/img/pots/soda1.jpg)
