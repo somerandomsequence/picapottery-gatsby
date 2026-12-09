@@ -16,7 +16,6 @@ I make functional domesticware in the production style, taking inspiration from 
 
 ![mug](/img/pots/mug.jpg)
 
-
 I am thankful for inspiration from many contemporary production potters, including those who have been so kind to invite me into their studios and share their craft. I did my initial pottery training with Liz Aylmer and Jenny Stock at the [Artesania del Prado](http://www.artesaniadelprado.es/) nearby to Olvera, Andalucia, Spain. I've also had the wonderful opportunity to practice at a number of community studios and learn from the residents there: [Ceramics Academy](https://ceramicsacademy.co.uk/home/) with [Taz Pollard](https://tazpollardceramics.com/) in South Molton, Devon, UK; [Céramiques](https://www.ceramiques.com.au/) in Melbourne, Australia; and the [Wakatipu Society of Potters in Queenstown](https://www.waikatopotters.co.nz/), New Zealand. I've also done skills workshops and firings with [Kayenta Fire](https://kayentafire.com/) in rural Utah, and sometimes fire with [St. Johns Clay](http://stjohnsclay.com) in my neighborhood in North Portland, Oregon, USA.
 
 ![olvera](/img/20220211-DSCF3500.jpg)
